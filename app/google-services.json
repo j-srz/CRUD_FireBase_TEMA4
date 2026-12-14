@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "102366715606",
+    "firebase_url": "https://fir-crud-226d6-default-rtdb.firebaseio.com",
+    "project_id": "fir-crud-226d6",
+    "storage_bucket": "fir-crud-226d6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:102366715606:android:3d2447e52f1f84d0843377",
+        "android_client_info": {
+          "package_name": "com.example.crud_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgnC2mxx8oJeoi4zoeF7qE4rINUweXRyQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
